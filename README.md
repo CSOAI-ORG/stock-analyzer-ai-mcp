@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/stock-analyzer-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/stock-analyzer-ai-mcp.html)
 
 # Stock Analyzer Ai MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/stock-analyzer-ai-mcp
 # Stock Analyzer Ai
 
 [![PyPI](https://img.shields.io/pypi/v/stock-analyzer-ai-mcp)](https://pypi.org/project/stock-analyzer-ai-mcp/) [![Python](https://img.shields.io/pypi/pyversions/stock-analyzer-ai-mcp)](https://pypi.org/project/stock-analyzer-ai-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Analyze stocks with financial ratios, comparisons, and sector performance data.
 
@@ -98,11 +96,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
